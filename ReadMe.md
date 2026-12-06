@@ -112,3 +112,7 @@ tailscale serve reset
 
 - `docs/architecture.md`
 - `docs/decisions/ADR-2026-04-18-local-first-web-architecture.md`
+
+## 旧 Google Apps Script 版
+
+旧版のソースは `src/` に参考資料として残しています。現行の Python 版の起動に Node.js や npm は不要です。旧版の npm 設定は[削除前のコミット](https://github.com/kimiyuki/myBooks/tree/cc750330e8652b742901522fa0271dee2c7d6200)で参照できます。旧版を再稼働する場合は、依存関係を更新してから使ってください。
